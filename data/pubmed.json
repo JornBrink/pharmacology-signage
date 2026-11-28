@@ -1,6 +1,34 @@
 {
-  "updated": "2026-11-27T15:56:27.041Z",
+  "updated": "2026-11-28T14:51:44.446Z",
   "publications": [
+    {
+      "id": "43102084",
+      "title": "Accelerating Drug Development Using Zebrafish Disease Models Supported by Pharmacokinetic-Pharmacodynamic Modeling as New Approach Methodology (NAM)",
+      "authors": [
+        "Forn-Cuní G",
+        "van Lieshout B",
+        "Koch B",
+        "Villellas C",
+        "van Asten S",
+        "Berlina D",
+        "Lanckacker E",
+        "Stoops B",
+        "Vreeken RJ",
+        "Roymans D",
+        "Krekels EHJ",
+        "van Hasselt JGC",
+        "Spaink HP",
+        "van Wijk RC"
+      ],
+      "journal": "Clinical pharmacology and therapeutics",
+      "year": "2026",
+      "doi": "doi: 10.1002/cpt.70567",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43102084/",
+      "abstract": "",
+      "tldr": "",
+      "citations": null,
+      "openAccessPdf": ""
+    },
     {
       "id": "43044887",
       "title": "Model-based interspecies scaling of LPS-induced inflammation",
@@ -123,10 +151,10 @@
       "year": "2026",
       "doi": "doi: 10.1128/aac.00980-26",
       "link": "https://pubmed.ncbi.nlm.nih.gov/42690196/",
-      "abstract": "W e",
+      "abstract": "",
       "tldr": "",
-      "citations": 0,
-      "openAccessPdf": "https://doi.org/10.1128/aac.00980-26"
+      "citations": null,
+      "openAccessPdf": ""
     },
     {
       "id": "42642789",
@@ -140,24 +168,6 @@
       "year": "2026",
       "doi": "doi: 10.1002/cpt.70453",
       "link": "https://pubmed.ncbi.nlm.nih.gov/42642789/",
-      "abstract": "",
-      "tldr": "",
-      "citations": null,
-      "openAccessPdf": ""
-    },
-    {
-      "id": "42638221",
-      "title": "Successful Translational Prediction of Bedaquiline's Phase 2a Clinical Trial Results against Tuberculosis: The Zebrafish as a New Approach Methodology",
-      "authors": [
-        "van Lieshout B",
-        "Hanuun A",
-        "van Hasselt JGC",
-        "van Wijk RC"
-      ],
-      "journal": "Clinical pharmacology and therapeutics",
-      "year": "2026",
-      "doi": "doi: 10.1002/cpt.70430",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42638221/",
       "abstract": "",
       "tldr": "",
       "citations": null,
