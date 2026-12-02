@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:58:09.339Z",
+  "updated": "2026-12-02T00:51:31.931Z",
   "publications": [
     {
       "id": "43102084",
@@ -43,10 +43,10 @@
       "year": "2026",
       "doi": "doi: 10.1016/j.ejps.2026.107717",
       "link": "https://pubmed.ncbi.nlm.nih.gov/43044887/",
-      "abstract": "",
-      "tldr": "",
-      "citations": null,
-      "openAccessPdf": ""
+      "abstract": "Lipopolysaccharide (LPS) challenge studies in animal models and healthy volunteers are widely used to investigate inflammatory cytokine responses and evaluate anti-inflammatory therapies. Quantitative interspecies differences complicate translation of anti-inflammatory responses and their pharmacological modulation from animals to humans. This study aimed to demonstrate how a model-based framework can be used to characterize LPS-induced cytokine responses and quantify interspecies differences towards improving animal-to-human translation. To this end, we utilized data from published LPS challenge studies in humans, pigs, and rats, from which study characteristics, LPS doses, and concentration-time profiles of interleukin-6 (IL-6) and tumour necrosis factor-α (TNF-α) were extracted. For each species, cytokine dynamics were characterized using a kinetic-pharmacodynamic (K-PD) model with a turnover model structure where LPS stimulated cytokine production. Delay differential equations (DDEs) were used to account for delayed cytokine production. The model framework adequately described species-specific IL-6 and TNF-α responses and enabled quantitative comparison of LPS effects on cytokine production. Overall, this study demonstrates how LPS challenge data can be integrated into a quantitative framework for investigating interspecies differences. The framework provides a foundation for quantitative translation of inflammatory responses from animal models to humans.",
+      "tldr": "How LPS challenge data can be integrated into a quantitative framework for investigating interspecies differences is demonstrated and provides a foundation for quantitative translation of inflammatory responses from animal models to humans.",
+      "citations": 0,
+      "openAccessPdf": "https://www.sciencedirect.com/science/article/pii/S0928098726002915/pdf"
     },
     {
       "id": "43018891",
@@ -168,10 +168,10 @@
       "year": "2026",
       "doi": "doi: 10.1002/cpt.70453",
       "link": "https://pubmed.ncbi.nlm.nih.gov/42642789/",
-      "abstract": "We previously developed a mechanistic model framework integrating physiologically based pharmacokinetic model (LeiCNS‐PK3.0), binding kinetics, and receptor dynamics, to predict regional human central nervous system (CNS) receptor occupancy (RO), using brain extracellular fluid (brainECF) concentrations. Positron emission tomography (PET)‐RO is a non‐invasive biomarker to estimate, and validate human CNS RO. However, for highly lipophilic drug buprenorphine brainECF concentrations‐based RO predictions deviated substantially from PET‐RO. This mismatch and the lipophilicity driven brain cell membrane (brainM) accumulation motivated us to investigate relevance of brainECF vs. brainM concentrations for PET‐RO. We identified human studies reporting plasma PK and CNS PET‐RO for D2 receptor ligands spanning lipophilicities. Population PK parameters, derived via model fitting, served as inputs to the mechanistic framework to simulate brainECF and brainM‐based regional RO and compared with PET‐RO. We systematically assessed the impact of lipophilicity, receptor dynamics, endogenous ligands, and schizophrenia‐related physiological changes on simulations accuracy. BrainM concentrations showed better agreement with PET‐RO than brainECF for five of eight D2 ligands. However, neither improvement nor brainM partitioning showed a clear trend with logP; KpM substitution yielded modest improvement. Receptor internalization reduced simulated RO and enhanced PET agreement (remoxipride/haloperidol), independent of lipophilicity. Endogenous dopamine and schizophrenia‐related changes had negligible effects. This study demonstrated that brainM concentrations offer improved PET‐RO alignment for a subset of compounds, independent of lipophilicity suggesting role of other drug‐specific factors in brainM accumulation or lack thereof. The integrated mechanistic framework offers potential to enhance CNS drug treatment, subject to further development via qMRI, hMRI, MRS, and controlled clinical studies.",
-      "tldr": "It is demonstrated that brainM concentrations offer improved PET‐RO alignment for a subset of compounds, independent of lipophilicity suggesting role of other drug‐specific factors in brainM accumulation or lack thereof.",
-      "citations": 1,
-      "openAccessPdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cpt.70453"
+      "abstract": "",
+      "tldr": "",
+      "citations": null,
+      "openAccessPdf": ""
     }
   ]
 }
