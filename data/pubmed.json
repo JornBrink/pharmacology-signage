@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:59:20.118Z",
+  "updated": "2026-12-07T18:02:37.605Z",
   "publications": [
     {
       "id": "43102084",
@@ -107,8 +107,8 @@
       "link": "https://pubmed.ncbi.nlm.nih.gov/42775990/",
       "abstract": "",
       "tldr": "",
-      "citations": null,
-      "openAccessPdf": ""
+      "citations": 0,
+      "openAccessPdf": "https://doi.org/10.1128/aac.01045-26"
     },
     {
       "id": "42771197",
