@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:48:59.054Z",
+  "updated": "2026-12-10T21:44:56.015Z",
   "publications": [
     {
       "id": "43102084",
@@ -107,8 +107,8 @@
       "link": "https://pubmed.ncbi.nlm.nih.gov/42775990/",
       "abstract": "",
       "tldr": "",
-      "citations": 0,
-      "openAccessPdf": "https://doi.org/10.1128/aac.01045-26"
+      "citations": null,
+      "openAccessPdf": ""
     },
     {
       "id": "42771197",
@@ -168,10 +168,10 @@
       "year": "2026",
       "doi": "doi: 10.1002/cpt.70453",
       "link": "https://pubmed.ncbi.nlm.nih.gov/42642789/",
-      "abstract": "We previously developed a mechanistic model framework integrating physiologically based pharmacokinetic model (LeiCNS‐PK3.0), binding kinetics, and receptor dynamics, to predict regional human central nervous system (CNS) receptor occupancy (RO), using brain extracellular fluid (brainECF) concentrations. Positron emission tomography (PET)‐RO is a non‐invasive biomarker to estimate, and validate human CNS RO. However, for highly lipophilic drug buprenorphine brainECF concentrations‐based RO predictions deviated substantially from PET‐RO. This mismatch and the lipophilicity driven brain cell membrane (brainM) accumulation motivated us to investigate relevance of brainECF vs. brainM concentrations for PET‐RO. We identified human studies reporting plasma PK and CNS PET‐RO for D2 receptor ligands spanning lipophilicities. Population PK parameters, derived via model fitting, served as inputs to the mechanistic framework to simulate brainECF and brainM‐based regional RO and compared with PET‐RO. We systematically assessed the impact of lipophilicity, receptor dynamics, endogenous ligands, and schizophrenia‐related physiological changes on simulations accuracy. BrainM concentrations showed better agreement with PET‐RO than brainECF for five of eight D2 ligands. However, neither improvement nor brainM partitioning showed a clear trend with logP; KpM substitution yielded modest improvement. Receptor internalization reduced simulated RO and enhanced PET agreement (remoxipride/haloperidol), independent of lipophilicity. Endogenous dopamine and schizophrenia‐related changes had negligible effects. This study demonstrated that brainM concentrations offer improved PET‐RO alignment for a subset of compounds, independent of lipophilicity suggesting role of other drug‐specific factors in brainM accumulation or lack thereof. The integrated mechanistic framework offers potential to enhance CNS drug treatment, subject to further development via qMRI, hMRI, MRS, and controlled clinical studies.",
-      "tldr": "It is demonstrated that brainM concentrations offer improved PET‐RO alignment for a subset of compounds, independent of lipophilicity suggesting role of other drug‐specific factors in brainM accumulation or lack thereof.",
-      "citations": 1,
-      "openAccessPdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cpt.70453"
+      "abstract": "",
+      "tldr": "",
+      "citations": null,
+      "openAccessPdf": ""
     }
   ]
 }
